@@ -1,21 +1,21 @@
 {
-  "description": "GBA DS by kyannon, https://github.com/kyannon/gba-ds | JSON by Pryxo",
+  "description": "PokeDaisy by lidor30, https://pokedaisy.com/ | JSON by Pryxo",
   "status": 2, 
   "entries": [
     {
-      "shortName": "gba",
+      "shortName": "gb",
       "emulator": {
-        "id": "gba-ds",
-        "name": "GBA DS (Standalone)",
+        "id": "pokedaisy",
+        "name": "PokeDaisy (Standalone)",
         "routeType": "path",
         "commands": [
           {
-            "description": "GBA DS (Standalone)",
-            "command": "io.github.kyannon.gbads/.LauncherActivity -e rom %ROM_PATH%"
+            "description": "PokeDaisy",
+            "command": "com.pokedaisy.app/.LaunchActivity -e ROM %ROM%"
           }
         ],
         "packages": [
-          "io.github.kyannon.gbads"
+          "com.pokedaisy.app"
         ]
       }
     }

@@ -1,0 +1,23 @@
+{
+  "description": "GBA Duo by khumam, https://github.com/khumam/gba-duo | JSON by Pear1053",
+  "status": 2, 
+  "entries": [
+    {
+      "shortName": "gba",
+      "emulator": {
+        "id": "gbaduo",
+        "name": "GBA Duo (Standalone)",
+        "routeType": "path",
+        "commands": [
+          {
+            "description": "GBA Duo",
+            "command": "%PACKAGE%/.library.LaunchActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "com.khumam.gbaduo"
+        ]
+      }
+    }
+  ]
+}
