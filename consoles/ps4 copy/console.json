@@ -1,0 +1,20 @@
+{
+  "description": "Added .chd/.CHD to Extensions",
+  "console": {
+    "shortName": "ps3",
+    "longName": "Sony PlayStation 3",
+    "releaseYear": "2006",
+    "releaseDate": "2006-11-11",
+    "manufacturer": "Sony",
+    "retroAchievementsId": "NA",
+    "romExtensions": [
+      ".iso",
+      ".ISO",
+      ".ps3",
+      ".PS3",
+      ".chd",
+      ".CHD"
+    ],
+    "emulators": []
+  }
+}

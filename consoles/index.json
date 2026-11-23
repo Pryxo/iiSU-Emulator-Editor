@@ -32,6 +32,10 @@
         {
       "id": "switch",
       "path": "switch/console.json"
+    },
+    {
+      "id": "ps3",
+      "path": "ps3/console.json"
     }
   ]
 }
