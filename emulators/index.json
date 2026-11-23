@@ -104,6 +104,10 @@
     {
       "id": "peanuts-native",
       "path": "peanuts-native/emulator.json"
+    },
+    {
+      "id": "pokemon-fulldex",
+      "path": "pokemon-fulldex/emulator.json"
     }
   ]
 }

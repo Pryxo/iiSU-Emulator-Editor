@@ -1,0 +1,23 @@
+{
+  "description": "Pokémon Fulldex by mamesj, https://github.com/mamesj/pokemon-fulldex",
+  "status": 1, 
+  "entries": [
+    {
+      "shortName": "nds",
+      "emulator": {
+        "id": "pokemon-fulldex",
+        "name": "Pokémon Fulldex (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "Pokémon Fulldex (Standalone)",
+            "command": "%PACKAGE%/.GameActivity -a android.intent.action.VIEW -t application/x-nintendo-ds-rom -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "io.github.mamesj.pokemonds"
+        ]
+      }
+    }
+  ]
+}
