@@ -108,6 +108,10 @@
     {
       "id": "pokemon-fulldex",
       "path": "pokemon-fulldex/emulator.json"
+    },
+    {
+      "id": "wiids",
+      "path": "wiids/emulator.json"
     }
   ]
 }

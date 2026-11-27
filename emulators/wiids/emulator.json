@@ -1,0 +1,23 @@
+{
+  "description": "WiiDS made by Maddex712, https://github.com/Maddex712/WiiDS",
+  "status": 1,
+  "entries": [
+    {
+      "shortName": "wii",
+      "emulator": {
+        "id": "wiids",
+        "name": "WiiDS (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "WiiDS (Standalone)",
+            "command": "%PACKAGE%/com.driftdroid.android.FrontendLaunchActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "io.github.maddex712.wiids"
+        ]
+      }
+    }
+  ]
+}
