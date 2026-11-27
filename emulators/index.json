@@ -112,6 +112,10 @@
     {
       "id": "wiids",
       "path": "wiids/emulator.json"
+    },
+    {
+      "id": "x360-mobile",
+      "path": "x360-mobile/emulator.json"
     }
   ]
 }

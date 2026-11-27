@@ -1,0 +1,27 @@
+{
+  "description": "New version for X360 Mobile",
+  "status": 2, 
+  "entries": [
+    {
+      "shortName": "xbox360",
+      "emulator": {
+        "id": "X360-MOBILE-OFFICIAL",
+        "name": "X360 Mobile Official (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "X360 Mobile",
+            "command": "emu.x360mobile.com/jp.xenia.emulator.FrontendLaunchActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          },
+          {
+            "description": "X360 Mobile Legacy (Standalone)",
+            "command": "emu.x360.mobile/emu.x360.mobile.X360MobileGameLaunchActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "emu.x360mobile.com"
+        ]
+      }
+    }
+  ]
+}
