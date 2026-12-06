@@ -1,0 +1,23 @@
+{
+  "description": "Cemu Plus made by danielcamilo1, https://github.com/danielcamilo1/cemu-plus",
+  "status": 2,
+  "entries": [
+    {
+      "shortName": "wiiu",
+      "emulator": {
+        "id": "cemuplus",
+        "name": "Cemu Plus (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "Cemu Plus",
+            "command": "info.cemu.cemuplus/info.cemu.cemu.emulation.EmulationActivity -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "info.cemu.cemuplus"
+        ]
+      }
+    }
+  ]
+}

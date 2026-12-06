@@ -116,6 +116,10 @@
     {
       "id": "x360-mobile",
       "path": "x360-mobile/emulator.json"
+    },
+    {
+      "id": "cemuplus",
+      "path": "cemuplus/emulator.json"
     }
   ]
 }
