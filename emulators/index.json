@@ -120,6 +120,18 @@
     {
       "id": "cemuplus",
       "path": "cemuplus/emulator.json"
+    },
+    {
+      "id": "xendroid-plus",
+      "path": "xendroid-plus/emulator.json"
+    },
+    {
+      "id": "joey64",
+      "path": "joey64/emulator.json"
+    },
+    {
+      "id": "azahar-rf",
+      "path": "azahar-rf/emulator.json"
     }
   ]
 }

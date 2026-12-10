@@ -1,0 +1,23 @@
+{
+  "description": "Xendroid-Plus by phforner0, https://github.com/phforner0/Xendroid-Plus",
+  "status": 2, 
+  "entries": [
+    {
+      "shortName": "xbox360",
+      "emulator": {
+        "id": "Xendroid-Plus",
+        "name": "Xendroid-Plus (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "Xendroid-Plus (Standalone)",
+            "command": "xendroid.compose.fork/xendroid.compose.EmulatorHostActivity -a xendroid.intent.action.xendroid -e game_uri %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "xendroid.compose.fork"
+        ]
+      }
+    }
+  ]
+}

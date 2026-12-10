@@ -1,0 +1,23 @@
+{
+  "description": "Joey64 by JoeysRetroHandhelds, https://github.com/JoeysRetroHandhelds/Joey64",
+  "status": 1, 
+  "entries": [
+    {
+      "shortName": "n64",
+      "emulator": {
+        "id": "JOEY64",
+        "name": "Joey64 (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "Joey64",
+            "command": "com.joeysretro.joey64/.MainActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "com.joeysretro.joey64"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "azahar-rf by rfandango, https://github.com/rfandango/azahar-rf",
+  "status": 1,
+  "entries": [
+    {
+      "shortName": "n3ds",
+      "emulator": {
+        "id": "AZAHAR-RF",
+        "name": "Azahar RF (Standalone)",
+        "routeType": "uri",
+        "commands": [
+          {
+            "description": "Azahar RF",
+            "command": "%PACKAGE%/org.citra.citra_emu.activities.EmulationActivity -a android.intent.action.VIEW -d %ROM_URI%"
+          }
+        ],
+        "packages": [
+          "io.github.rfandango.azahar"
+        ]
+      }
+    }
+  ]
+}
