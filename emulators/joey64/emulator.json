@@ -11,7 +11,7 @@
         "commands": [
           {
             "description": "Joey64",
-            "command": "com.joeysretro.joey64/.MainActivity -a android.intent.action.VIEW -d %ROM_URI%"
+            "command": "%PACKAGE%/.MainActivity -a android.intent.action.VIEW -d %ROM_URI%"
           }
         ],
         "packages": [
