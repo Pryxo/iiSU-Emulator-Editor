@@ -11,7 +11,7 @@
         "commands": [
           {
             "description": "Xendroid-Plus (Standalone)",
-            "command": "xendroid.compose.fork/xendroid.compose.EmulatorHostActivity -a xendroid.intent.action.xendroid -e game_uri %ROM_URI%"
+            "command": "%PACKAGE%/xendroid.compose.EmulatorHostActivity -a xendroid.intent.action.xendroid -e game_uri %ROM_URI%"
           }
         ],
         "packages": [
